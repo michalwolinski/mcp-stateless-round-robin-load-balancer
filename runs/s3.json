@@ -1,0 +1,136 @@
+{
+ "legacy_sticky/legacy": {
+  "protocol": "2025-11-25",
+  "http_requests_per_connection": 6.0,
+  "request_sequence": [
+   "POST initialize",
+   "POST notifications/initialized",
+   "GET",
+   "POST tools/call",
+   "POST tools/list",
+   "DELETE"
+  ],
+  "first_call_median_ms": 12.2,
+  "first_call_ms_all": [
+   10.3,
+   10.4,
+   10.4,
+   10.5,
+   10.8,
+   10.9,
+   11.1,
+   11.2,
+   11.4,
+   12.0,
+   12.2,
+   12.3,
+   12.7,
+   13.4,
+   14.2,
+   14.4,
+   15.6,
+   15.8,
+   15.8,
+   45.9
+  ]
+ },
+ "legacy_sticky/auto": {
+  "protocol": "2025-11-25",
+  "http_requests_per_connection": 7.0,
+  "request_sequence": [
+   "POST server/discover",
+   "POST initialize",
+   "POST notifications/initialized",
+   "GET",
+   "POST tools/call",
+   "POST tools/list",
+   "DELETE"
+  ],
+  "first_call_median_ms": 13.0,
+  "first_call_ms_all": [
+   11.5,
+   11.7,
+   12.0,
+   12.1,
+   12.4,
+   12.5,
+   12.6,
+   12.7,
+   12.7,
+   12.8,
+   13.0,
+   13.1,
+   13.1,
+   13.4,
+   13.4,
+   14.8,
+   15.8,
+   15.9,
+   16.6,
+   17.8
+  ]
+ },
+ "modern_rr/auto": {
+  "protocol": "2026-07-28",
+  "http_requests_per_connection": 3.0,
+  "request_sequence": [
+   "POST server/discover",
+   "POST tools/call",
+   "POST tools/list"
+  ],
+  "first_call_median_ms": 8.2,
+  "first_call_ms_all": [
+   6.9,
+   7.1,
+   7.3,
+   7.4,
+   7.5,
+   7.5,
+   7.6,
+   7.7,
+   7.8,
+   8.2,
+   8.2,
+   8.3,
+   8.4,
+   8.6,
+   8.6,
+   9.1,
+   9.4,
+   9.5,
+   10.8,
+   13.1
+  ]
+ },
+ "modern_rr/2026-07-28": {
+  "protocol": "2026-07-28",
+  "http_requests_per_connection": 2.0,
+  "request_sequence": [
+   "POST tools/call",
+   "POST tools/list"
+  ],
+  "first_call_median_ms": 7.6,
+  "first_call_ms_all": [
+   6.5,
+   6.5,
+   6.6,
+   6.8,
+   7.1,
+   7.2,
+   7.3,
+   7.5,
+   7.6,
+   7.6,
+   7.6,
+   7.7,
+   8.1,
+   8.6,
+   8.7,
+   8.8,
+   9.2,
+   9.5,
+   9.6,
+   32.6
+  ]
+ }
+}

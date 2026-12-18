@@ -1,0 +1,14 @@
+{
+ "workers": 8,
+ "calls_per_client": 10,
+ "old": {
+  "clients": 200,
+  "calls_ok": 2000,
+  "calls_failed": 0
+ },
+ "new": {
+  "clients": 200,
+  "calls_ok": 2000,
+  "calls_failed": 0
+ }
+}

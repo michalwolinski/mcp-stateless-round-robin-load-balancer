@@ -1,0 +1,19 @@
+name: mcpstateless
+services:
+  v1a: {image: probe-v1, hostname: v1a}
+  v1b: {image: probe-v1, hostname: v1b}
+  v1c: {image: probe-v1, hostname: v1c}
+  v1sa: {image: probe-v1, hostname: v1sa, environment: {STATELESS: '1'}}
+  v1sb: {image: probe-v1, hostname: v1sb, environment: {STATELESS: '1'}}
+  v1sc: {image: probe-v1, hostname: v1sc, environment: {STATELESS: '1'}}
+  v2a: {image: probe-v2, hostname: v2a, volumes: ['jobs:/data']}
+  v2b: {image: probe-v2, hostname: v2b, volumes: ['jobs:/data']}
+  v2c: {image: probe-v2, hostname: v2c, volumes: ['jobs:/data']}
+  v2s: {image: probe-v2, hostname: v2s, environment: {STATELESS: '1'}, volumes: ['jobs:/data']}
+  lb:
+    image: haproxy:3.0
+    volumes: ["./haproxy.cfg:/usr/local/etc/haproxy/haproxy.cfg:ro"]
+    ports: ["18080:8080", "18081:8081", "18082:8082", "18083:8083", "18084:8084", "18404:8404"]
+    depends_on: [v2s, v1a, v1b, v1c, v1sa, v1sb, v1sc, v2a, v2b, v2c]
+volumes:
+  jobs:

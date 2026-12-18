@@ -1,0 +1,63 @@
+{
+ "legacy_rr": {
+  "clients": 100,
+  "calls_per_client": 10,
+  "calls_ok": 300,
+  "calls_failed": 700,
+  "clients_all_ok": 0,
+  "http_codes": {
+   "404": 700,
+   "200": 300
+  },
+  "answered_by": {
+   "v1a": 300
+  }
+ },
+ "modern_rr": {
+  "clients": 100,
+  "calls_per_client": 10,
+  "calls_ok": 1000,
+  "calls_failed": 0,
+  "clients_all_ok": 100,
+  "http_codes": {
+   "200": 1000
+  },
+  "answered_by": {
+   "v2b": 334,
+   "v2c": 333,
+   "v2a": 333
+  }
+ },
+ "legacy_sticky": {
+  "clients": 100,
+  "calls_per_client": 10,
+  "calls_ok": 1000,
+  "calls_failed": 0,
+  "clients_all_ok": 100,
+  "http_codes": {
+   "200": 1000
+  },
+  "answered_by": {
+   "v1a": 340,
+   "v1b": 330,
+   "v1c": 330
+  }
+ },
+ "legacy_stateless": {
+  "clients": 100,
+  "calls_per_client": 10,
+  "calls_ok": 1000,
+  "calls_failed": 0,
+  "clients_all_ok": 100,
+  "http_codes": {
+   "200": 1000
+  },
+  "answered_by": {
+   "v1sc": 400,
+   "v1sa": 300,
+   "v1sb": 300
+  }
+ },
+ "legacy_stateless_session_id_issued": false,
+ "sample_404_body": "{\"jsonrpc\":\"2.0\",\"id\":\"server-error\",\"error\":{\"code\":-32600,\"message\":\"Session not found\"}}"
+}

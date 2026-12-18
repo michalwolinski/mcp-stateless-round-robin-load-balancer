@@ -1,0 +1,136 @@
+{
+ "legacy_sticky/legacy": {
+  "protocol": "2025-11-25",
+  "http_requests_per_connection": 6.0,
+  "request_sequence": [
+   "POST initialize",
+   "POST notifications/initialized",
+   "GET",
+   "POST tools/call",
+   "POST tools/list",
+   "DELETE"
+  ],
+  "first_call_median_ms": 427.1,
+  "first_call_ms_all": [
+   419.6,
+   422.8,
+   423.2,
+   423.3,
+   423.6,
+   423.8,
+   424.0,
+   425.0,
+   425.1,
+   427.0,
+   427.1,
+   427.6,
+   427.7,
+   427.8,
+   427.9,
+   428.5,
+   429.9,
+   430.5,
+   433.5,
+   461.2
+  ]
+ },
+ "legacy_sticky/auto": {
+  "protocol": "2025-11-25",
+  "http_requests_per_connection": 7.0,
+  "request_sequence": [
+   "POST server/discover",
+   "POST initialize",
+   "POST notifications/initialized",
+   "GET",
+   "POST tools/call",
+   "POST tools/list",
+   "DELETE"
+  ],
+  "first_call_median_ms": 480.3,
+  "first_call_ms_all": [
+   474.8,
+   477.6,
+   478.0,
+   478.0,
+   479.2,
+   479.5,
+   479.6,
+   479.7,
+   480.2,
+   480.2,
+   480.3,
+   480.6,
+   480.9,
+   481.2,
+   481.9,
+   482.8,
+   483.0,
+   483.2,
+   486.0,
+   487.3
+  ]
+ },
+ "modern_rr/auto": {
+  "protocol": "2026-07-28",
+  "http_requests_per_connection": 3.0,
+  "request_sequence": [
+   "POST server/discover",
+   "POST tools/call",
+   "POST tools/list"
+  ],
+  "first_call_median_ms": 217.5,
+  "first_call_ms_all": [
+   215.4,
+   215.6,
+   216.3,
+   216.7,
+   216.8,
+   216.9,
+   217.1,
+   217.3,
+   217.4,
+   217.5,
+   217.5,
+   217.8,
+   218.0,
+   218.1,
+   218.2,
+   218.4,
+   218.7,
+   218.9,
+   219.4,
+   220.0
+  ]
+ },
+ "modern_rr/2026-07-28": {
+  "protocol": "2026-07-28",
+  "http_requests_per_connection": 2.0,
+  "request_sequence": [
+   "POST tools/call",
+   "POST tools/list"
+  ],
+  "first_call_median_ms": 164.6,
+  "first_call_ms_all": [
+   161.3,
+   161.7,
+   161.8,
+   162.0,
+   162.0,
+   162.3,
+   162.4,
+   162.6,
+   162.8,
+   164.3,
+   164.6,
+   164.9,
+   164.9,
+   165.2,
+   165.3,
+   165.4,
+   165.5,
+   165.6,
+   165.7,
+   166.1
+  ]
+ }
+}

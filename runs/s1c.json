@@ -1,0 +1,8 @@
+{
+ "clients": 300,
+ "calls_per_client": 10,
+ "workers": 8,
+ "calls_ok": 992,
+ "calls_failed": 2008,
+ "clients_all_ok": 0
+}

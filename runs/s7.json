@@ -1,0 +1,27 @@
+{
+ "v1 stateful (control)": {
+  "protocol": "2025-11-25",
+  "text": "elicited:accept",
+  "seconds": 0.1
+ },
+ "v1 stateless_http": {
+  "protocol": null,
+  "text": "no answer within 15 s",
+  "seconds": 15.0
+ },
+ "v2 old client, stateful (control)": {
+  "protocol": "2025-11-25",
+  "text": "elicited:accept",
+  "seconds": 0.0
+ },
+ "v2 old client, stateless_http": {
+  "protocol": "2025-11-25",
+  "text": "ERR NoBackChannelError",
+  "seconds": 0.0
+ },
+ "v2 new client": {
+  "protocol": "2026-07-28",
+  "text": "ERR NoBackChannelError",
+  "seconds": 0.0
+ }
+}

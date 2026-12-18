@@ -1,0 +1,12 @@
+{
+ "clients": 100,
+ "calls_per_client": 10,
+ "session_ids_issued": 100,
+ "calls_ok": 300,
+ "calls_failed": 700,
+ "clients_all_ok": 0,
+ "http_codes": {
+  "404": 700,
+  "200": 300
+ }
+}

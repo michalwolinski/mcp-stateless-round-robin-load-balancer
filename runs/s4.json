@@ -1,0 +1,16 @@
+{
+ "mem": {
+  "handles": 300,
+  "found_on_next_call": 108,
+  "workers": 8
+ },
+ "db": {
+  "handles": 300,
+  "found_on_next_call": 300,
+  "workers": 8
+ },
+ "mem_sequential_client": {
+  "handles": 60,
+  "found_on_next_call": 0
+ }
+}
