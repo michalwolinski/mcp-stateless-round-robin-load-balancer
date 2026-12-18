@@ -27,7 +27,7 @@ Ports: 18080 old protocol round-robin, 18081 2026-07-28 round-robin, 18082 old p
 
 | Path | What it is |
 |---|---|
-| `server_v1.py`, `server_v2.py` | the one-tool server (and the tools that keep state) for SDK 1.30.0 and 2.3.0 |
+| `server_v1.py`, `server_v2.py` | the server for SDK 1.30.0 (`whoami`, `ask`) and for 2.3.0 (also `start_job`/`job_status` with handles in memory or in a shared SQLite file) |
 | `Dockerfile`, `Dockerfile.client`, `compose.yml` | the server image (SDK version as build argument), the client image, three replicas per stack |
 | `haproxy.cfg` | the balancer: round-robin, sticky on `Mcp-Session-Id`, and the variants of the article |
 | `run.py` | the runner: every scenario, the handle store and the rolling-restart load |
